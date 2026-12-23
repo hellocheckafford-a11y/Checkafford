@@ -213,6 +213,15 @@
 .rel-guides a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 18px;color:var(--text);text-decoration:none;font-size:14px;font-weight:500;line-height:1.4;transition:border-color .2s;}
 .rel-guides a:hover{border-color:var(--accent);}
 .rel-guides .arr{color:var(--accent);flex-shrink:0;}
+  /* RYU affiliate card */
+  .ryu-partner { margin-top: 20px; padding: 18px; border-radius: 14px; border: 1px solid rgba(0,229,160,.25); background: var(--surface2); overflow-wrap: anywhere; }
+  .ryu-partner h3 { font-family: var(--font-display); font-size: 18px; line-height: 1.35; margin: 8px 0; }
+  .ryu-partner p { font-size: 13px; line-height: 1.6; color: #b9b9cc; margin: 8px 0; }
+  .ryu-partner .ryu-label { color: var(--accent); font-size: 11px; font-weight: 600; }
+  .ryu-partner .ryu-cta { display: block; margin-top: 14px; padding: 12px; border-radius: 10px; background: var(--accent); color: #000; text-align: center; text-decoration: none; font-weight: 700; font-size: 14px; }
+  .ryu-partner .ryu-cta:hover { background: #00ffb3; }
+  .ryu-partner .ryu-cta:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+  .ryu-partner .ryu-disclosure { font-size: 12px; margin: 12px 0 0; }
 </style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHN6PQSLWN"></script>
@@ -309,6 +318,13 @@
             <div class="stat-item"><div class="stat-label" id="s4-lbl">Total Interest</div><div class="stat-value" id="stat-interest">–</div></div>
           </div>
           <div class="tip-box" id="tip-box"><strong id="tip-label">TIP</strong><span id="tip-text">–</span></div>
+          <aside class="ryu-partner" aria-labelledby="ryu-title">
+            <p class="ryu-label" id="ryu-label">Paid affiliate partnership</p>
+            <h3 id="ryu-title">Already have a mortgage? Explore ways to pay it off sooner.</h3>
+            <p id="ryu-body">Watch an introduction to Replace Your Mortgage's alternative mortgage payoff strategy. Compare its costs and risks with making extra principal payments on your current loan.</p>
+            <p class="ryu-disclosure" id="ryu-disclosure">CheckAfford may earn a commission if you enroll through this link. This strategy may involve a home equity line of credit (HELOC), borrowing costs and variable rates. Results are not guaranteed and it may not suit you.</p>
+            <a class="ryu-cta" id="ryu-cta" href="https://rym.replaceyouruniversity.com/payoff-strategy-video?linkId=lp_274181&amp;sourceId=elba-guissepe-22&amp;tenantId=ryupartners" rel="sponsored noopener noreferrer" target="_blank" onclick="if (typeof gtag === 'function') gtag('event', 'affiliate_click', {affiliate_partner:'ryu', placement:'mortgage_results'});">Watch the strategy video ↗</a>
+          </aside>
         </div>
       </div>
     </div>
@@ -393,6 +409,11 @@
     }
   };
   const translations = {
+    'ryu-label': { en: "Paid affiliate partnership", es: "Colaboración comercial de afiliación" },
+    'ryu-title': { en: "Already have a mortgage? Explore ways to pay it off sooner.", es: "¿Ya tienes una hipoteca? Explora formas de amortizarla antes." },
+    'ryu-body': { en: "Watch an introduction to Replace Your Mortgage's alternative mortgage payoff strategy. Compare its costs and risks with making extra principal payments on your current loan.", es: "Conoce la estrategia alternativa de amortización de Replace Your Mortgage. Compara sus costos y riesgos con realizar pagos adicionales al capital de tu préstamo actual." },
+    'ryu-disclosure': { en: "CheckAfford may earn a commission if you enroll through this link. This strategy may involve a home equity line of credit (HELOC), borrowing costs and variable rates. Results are not guaranteed and it may not suit you.", es: "CheckAfford puede recibir una comisión si te inscribes mediante este enlace. Esta estrategia puede incluir una línea de crédito sobre el valor de tu vivienda (HELOC), costos de financiamiento y tasas variables. Los resultados no están garantizados y puede no ser adecuada para ti." },
+    'ryu-cta': { en: "Watch the strategy video ↗", es: "Ver el video de la estrategia ↗" },
     'bc-label': { en: 'Mortgage Calculator', es: 'Calculadora de Hipoteca' },
     'badge-text': { en: 'Mortgage Calculator', es: 'Calculadora de Hipoteca' },
     'hero-title': { en: 'Can you afford that <em>mortgage?</em>', es: '¿Puedes pagar esa <em>hipoteca?</em>' },
